@@ -1,0 +1,8 @@
+{
+  "name": "Constructo Pro - Gestión de Corralón",
+  "description": "Plataforma integral para corralones de materiales de construcción con módulos de administración, portal del cliente y logística de entregas.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
